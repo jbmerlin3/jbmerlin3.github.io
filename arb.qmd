@@ -1,0 +1,44 @@
+---
+title: "Arb Comp Tool"
+page-layout: full
+description: "Arb Comp Tool, a Shiny app that projects every arbitration-eligible player's salary and finds the past cases a hearing panel would weigh."
+---
+
+```{=html}
+<div class="doc-actions">
+  <a class="btn btn-outline-primary btn-sm" href="https://jonathanmerlin.shinyapps.io/arb-comp-tool/" target="_blank" rel="noopener">Open the app in a new tab</a>
+</div>
+
+<div class="app-frame" id="app-frame">
+  <img src="images/arb-tool.png" alt="Arb Comp Tool: the 2027 arbitration class with each player's estimated salary, range and tender call">
+  <div class="launch">
+    <button class="btn btn-primary" id="launch-app" type="button">Launch the live app</button>
+    <small>The app sleeps when idle and can take up to a minute to wake up.</small>
+  </div>
+  <div class="waking" aria-live="polite">
+    <div class="spinner-border text-primary" role="status"></div>
+    <p>Waking up the app. This can take up to a minute on the first visit of the day.</p>
+  </div>
+</div>
+
+<script>
+  // The app loads only on click, so readers who just skim this page
+  // do not spend the shinyapps.io free tier's monthly active hours.
+  document.getElementById("launch-app").addEventListener("click", function () {
+    var frame = document.getElementById("app-frame");
+    var iframe = document.createElement("iframe");
+    iframe.src = "https://jonathanmerlin.shinyapps.io/arb-comp-tool/";
+    iframe.title = "Arb Comp Tool (live)";
+    frame.appendChild(iframe);
+    frame.classList.add("loaded");
+  });
+</script>
+```
+
+## What it does
+
+The app gives a club one projected salary for every player in this winter's arbitration class, then builds the comparison an arbitration panel would see. First-time cases are priced as a starting salary; second through fourth-time cases are priced as a raise on last year's salary.
+
+- **Club.** All 275 players in the 2027 class, with an estimate, a range and a tender call for each.
+- **Compare.** The closest past cases for any player, matched on service time, role, platform and career stats, with weights that can be shifted toward power, speed and defense, or on-base skills. It also builds side-by-side exhibits, career lines and award context.
+- **Market.** Every one-year arbitration salary from 2017 through 2026, filterable by position, class and year.

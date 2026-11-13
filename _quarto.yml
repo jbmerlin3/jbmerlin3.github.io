@@ -28,6 +28,8 @@ website:
         text: About
       - href: app.qmd
         text: Arsenal App
+      - href: arb.qmd
+        text: Arb Tool
       - text: Projects
         menu:
           - href: projects/index.qmd

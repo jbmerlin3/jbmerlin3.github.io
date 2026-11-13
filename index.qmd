@@ -47,6 +47,11 @@ Payton Tolle's 2026 season, 2,095 pitches by movement. Built from the same data 
     <span class="work-title">Pitcher Arsenal</span>
     <span class="work-what">Any pitcher's movement, usage, pitch characteristics and heat maps within major league context.</span>
   </a></li>
+  <li><a href="arb.html">
+    <span class="work-kind">Live App</span>
+    <span class="work-title">Arb Comp Tool</span>
+    <span class="work-what">A projected salary for every arbitration-eligible player, and the past cases a hearing panel would weigh.</span>
+  </a></li>
   <li><a href="projects/detmers-trade-evaluation/index.html">
     <span class="work-kind">Trade Evaluation</span>
     <span class="work-title">Acquiring Reid Detmers</span>
