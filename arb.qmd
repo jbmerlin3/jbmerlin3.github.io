@@ -42,3 +42,11 @@ The app gives a club one projected salary for every player in this winter's arbi
 - **Club.** All 275 players in the 2027 class, with an estimate, a range and a tender call for each.
 - **Compare.** The closest past cases for any player, matched on service time, role, platform and career stats, with weights that can be shifted toward power, speed and defense, or on-base skills. It also builds side-by-side exhibits, career lines and award context.
 - **Market.** Every one-year arbitration salary from 2017 through 2026, filterable by position, class and year.
+
+**How close it gets.** On 2025-26 cases it had not seen, the salary model's typical miss was $237K. MLB Trade Rumors' projections missed by $225K on the same winters, and the typical gap between a player's and a club's filings is $550K.
+
+## Try it
+
+1. Launch the app and click any player on the Club board.
+2. Compare opens with his estimate and the closest past cases.
+3. Open Career overview for his full line, or add a comp in the sidebar to build side-by-side exhibits.
