@@ -1,7 +1,7 @@
 project:
   type: website
   output-dir: _site
-  # Pages are .qmd only, so the repo's README and CLAUDE.md notes never become public pages
+  # Pages are .qmd only, so the README never becomes a public page
   render:
     - "**/*.qmd"
   resources:
